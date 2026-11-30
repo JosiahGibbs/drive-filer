@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Drive Filer</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#21416b"/>
+      <stop offset="1" stop-color="#2f6aa3"/>
+    </linearGradient>
+    <mask id="crescent">
+      <rect width="512" height="512" fill="#fff"/>
+      <circle cx="424" cy="86" r="34" fill="#000"/>
+    </mask>
+  </defs>
+  <!-- night-blue tile -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- moon: it works at night -->
+  <circle cx="400" cy="108" r="40" fill="#f5c451" mask="url(#crescent)"/>
+  <!-- folder back -->
+  <path d="M96 212 Q96 190 118 190 H204 Q214 190 221 197 L246 222 H394 Q416 222 416 244 V398 Q416 420 394 420 H118 Q96 420 96 398 Z" fill="#bcd4ee"/>
+  <!-- document sliding into the folder -->
+  <g transform="rotate(-9 262 214)">
+    <rect x="190" y="112" width="150" height="196" rx="14" fill="#fffaf0"/>
+    <rect x="214" y="144" width="100" height="12" rx="6" fill="#d9c49a"/>
+    <rect x="214" y="170" width="78" height="12" rx="6" fill="#d9c49a"/>
+    <rect x="214" y="196" width="92" height="12" rx="6" fill="#d9c49a"/>
+  </g>
+  <!-- folder front -->
+  <path d="M96 268 Q96 250 114 250 H398 Q416 250 416 268 V398 Q416 420 394 420 H118 Q96 420 96 398 Z" fill="#ffffff"/>
+</svg>
