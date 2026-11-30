@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drive Filer Help</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="index.html"><img src="logo.svg" alt="" width="64" height="64"><span>Drive Filer</span></a>
+</header>
+<main>
+<h1>Help</h1>
+<p>Drive Filer keeps your Google Drive tidy. Every night around midnight, it looks at the documents sitting at the top of your Drive (outside any folder), moves each one into the folder where similar documents already are, and emails you a list of what it did. You don't need to do anything for it to work.</p>
+
+<nav class="jump" aria-label="On this page">
+<a href="#email">The nightly email</a>
+<a href="#wrong">Wrong folder</a>
+<a href="#left">Left at the top</a>
+<a href="#names">New names</a>
+<a href="#rules">Always file something a certain way</a>
+<a href="#signin">Signing in again</a>
+<a href="#stop">Turning it off</a>
+</nav>
+
+<h2 id="email">The nightly email</h2>
+<p>You only get an email on nights when there was something at the top of your Drive. It lists:</p>
+<ul>
+<li><strong>Each document it filed</strong>, with a link to the document and a link to the folder it went to.</li>
+<li><strong>"Was"</strong>, if it gave the document a clearer name, so you can still recognize it.</li>
+<li><strong>Why</strong> it picked that folder, usually "similar to (another document) in that folder".</li>
+<li><strong>Left at the top</strong>: documents it wasn't sure about. Those haven't moved.</li>
+</ul>
+<p>Nothing is ever deleted. Moving a document doesn't change who it's shared with, and old links to it still work.</p>
+
+<h2 id="wrong">If something went to the wrong folder</h2>
+<p>Just move it where it belongs, the way you normally would in Google Drive. Drive Filer relearns from your folders every night, so the next time a similar document comes along, it follows your lead.</p>
+<p>If a whole night went wrong, ask Josiah. He can put everything from that night back with one command.</p>
+
+<h2 id="left">If it left a document at the top</h2>
+<p>That means it wasn't sure, which happens with documents unlike anything already in your folders, or with unhelpful names like <em>scan0012.pdf</em>. File it yourself whenever you like. Once a few similar documents are in a folder, it starts filing that kind on its own.</p>
+
+<h2 id="names">About the new names</h2>
+<p>In folders where your documents start with a date (like <em>2026-07-24 ASHA certification letter.pdf</em>), it names new ones the same way, using the date in the document. In other folders, it only tidies the name: underscores become spaces, and leftovers like "Copy of" or "(1)" are removed. You can rename anything back. It only renames documents it moves from the top of your Drive, never ones already in folders.</p>
+
+<h2 id="rules">If you want something always filed a certain way</h2>
+<p>Tell Josiah. For example: "anything with <em>EOB</em> in the name goes to Medical &amp; Insurance". He can add a rule, and rules always win.</p>
+
+<h2 id="signin">If Josiah asks you to sign in again</h2>
+<p>Rarely, Google asks Drive Filer to sign in again, for example after a password change. Josiah will let you know and set it up. When the Google sign-in page opens:</p>
+<ol>
+<li>Choose your Google account and sign in as usual.</li>
+<li>Google shows <strong>"Google hasn't verified this app"</strong>. That's expected: Drive Filer is a private family tool, not a public app that's been through Google's review. Click <strong>Advanced</strong>, then <strong>Go to Drive Filer (unsafe)</strong>.</li>
+<li>Allow access to your Google Drive and click <strong>Continue</strong>.</li>
+<li>When the page says the sign-in is complete, close it and let Josiah know.</li>
+</ol>
+<p>Only sign in when Josiah has asked you to. If a Drive Filer sign-in page ever appears unexpectedly, close it and check with him.</p>
+
+<h2 id="stop">Turning it off</h2>
+<p>Ask Josiah, or remove its access yourself: go to <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>, choose <strong>Drive Filer</strong>, and click <strong>Delete all connections</strong>. Your documents stay exactly where they are.</p>
+
+<p class="muted">Questions? Reply to any Drive Filer email to reach Josiah. See also the <a href="privacy.html">privacy policy</a>.</p>
+</main>
+</body>
+</html>

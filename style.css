@@ -14,5 +14,11 @@ header.site { border-bottom: 4px solid transparent;
   color: var(--fg); text-decoration: none; font-size: 28px; font-weight: 700; }
 .brand img { border-radius: 14px; }
 main { padding-top: 28px; }
+h2[id] { scroll-margin-top: 16px; }
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 8px; }
+.jump a { font-size: 14px; padding: 4px 12px; border: 1px solid var(--muted); border-radius: 999px;
+  color: var(--fg); text-decoration: none; }
+.jump a:hover { border-color: var(--link); color: var(--link); }
+ol li, ul li { margin: 4px 0; }
 a { color: var(--link); }
 .muted { color: var(--muted); font-size: 14px; }
